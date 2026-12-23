@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Match Battle — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #fff8e7;
+      --card: #ffffff;
+      --ink: #4a2511;
+      --muted: #7a5238;
+      --accent: #328338;
+      --border: #eedcb8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .brand {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+    .nav {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    .nav a, .lang-btn {
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+      box-shadow: 0 4px 18px rgba(86, 44, 25, 0.06);
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    .updated { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+    h2 { margin-top: 26px; margin-bottom: 8px; font-size: 18px; color: var(--ink); }
+    p, li { color: #3a2010; font-size: 15px; }
+    ul { padding-left: 20px; }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">Match Battle</div>
+      <div class="nav">
+        <a href="support.html" id="nav-support">Support</a>
+        <button class="lang-btn" id="lang-toggle" onclick="toggleLang()">中文</button>
+      </div>
+    </header>
+
+    <main class="card">
+      <div id="content-en">
+        <h1>Privacy Policy</h1>
+        <div class="updated">Effective Date: December 23, 2026 &middot; App: Match Battle (com.nightelf.matchbattle)</div>
+
+        <p>Match Battle ("the App") respects your privacy. This Privacy Policy explains how the App handles information when you play on iOS or iPadOS.</p>
+
+        <h2>1. Data We Do Not Collect</h2>
+        <p>We do <strong>not</strong> collect, store, sell, or share any personal information. Specifically, Match Battle:</p>
+        <ul>
+          <li>Does not require account registration, login, email address, or phone number.</li>
+          <li>Does not include third-party advertising SDKs, analytics trackers, or cross-app tracking.</li>
+          <li>Does not access your contacts, photos, camera, microphone, or precise location.</li>
+        </ul>
+
+        <h2>2. Local Device Storage</h2>
+        <p>The App uses standard local storage on your device (<code>SharedPreferences</code> / <code>UserDefaults</code>) solely to save your preferences and local game progress, including:</p>
+        <ul>
+          <li>Language preference (English / Chinese)</li>
+          <li>Music, sound effects, and haptic feedback toggles</li>
+          <li>Local best score and win count</li>
+        </ul>
+        <p>This data never leaves your device and is automatically removed if you uninstall the App.</p>
+
+        <h2>3. Online Multiplayer (Real-Time Relay)</h2>
+        <p>When you choose to play <strong>Online Duel</strong>, the App connects to our game relay server over a secure WebSocket connection solely to match two players and synchronize real-time gameplay data (such as a room code, shared board seed, timer, scores, and tile swap actions). This session data is ephemeral, exists only in memory for the duration of the match, and is not linked to your personal identity.</p>
+
+        <h2>4. Children's Privacy</h2>
+        <p>Match Battle is rated 4+ and does not knowingly collect any personal information from children or any other users.</p>
+
+        <h2>5. Changes to This Policy</h2>
+        <p>If we update this Privacy Policy in the future, we will post the revised version on this page with an updated effective date.</p>
+
+        <h2>6. Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy or the App, please reach out via our <a href="https://github.com/ruancanghui-hub/match-battle-private/issues">GitHub Support Page</a>.</p>
+      </div>
+
+      <div id="content-zh" class="hidden">
+        <h1>隐私政策</h1>
+        <div class="updated">生效日期：2026 年 12 月 23 日 &middot; 应用：霓晶对决 · Match Battle（com.nightelf.matchbattle）</div>
+
+        <p>《霓晶对决 · Match Battle》（以下简称“本应用”）尊重并保护您的隐私。本隐私政策说明本应用在您使用 iOS / iPadOS 设备游玩时如何处理信息。</p>
+
+        <h2>1. 我们不收集个人数据</h2>
+        <p>我们<strong>不会</strong>收集、存储、出售或共享任何个人身份信息。具体而言，本应用：</p>
+        <ul>
+          <li>无需注册账号或登录，不收集姓名、邮箱或手机号。</li>
+          <li>不接入任何第三方广告 SDK、统计追踪工具或跨应用追踪。</li>
+          <li>不请求访问您的通讯录、相册、相机、麦克风或位置信息。</li>
+        </ul>
+
+        <h2>2. 本地设备存储</h2>
+        <p>本应用仅使用设备本地存储（<code>SharedPreferences</code> / <code>UserDefaults</code>）保存您的偏好设置与本地成绩，包括：</p>
+        <ul>
+          <li>语言设置（中文 / 英文）</li>
+          <li>音乐、音效与触感反馈开关</li>
+          <li>本地最高分与胜场记录</li>
+        </ul>
+        <p>上述数据仅保存在您的设备本地，不会上传至服务器；卸载应用后将自动清除。</p>
+
+        <h2>3. 真人联机对战（实时中继）</h2>
+        <p>当您主动进入<strong>真人对战</strong>时，本应用会通过加密 WebSocket 连接到对战中继服务器，仅用于匹配两位玩家并实时同步当场对局数据（如房间号、共享随机种子、倒计时、分数与棋盘交换操作）。此类数据仅在对局期间临时存在于内存中，不与任何个人身份信息关联，也不作持久化留存。</p>
+
+        <h2>4. 儿童隐私</h2>
+        <p>本应用适合 4 岁及以上全年龄段用户，不会收集包括儿童在内的任何用户的个人信息。</p>
+
+        <h2>5. 政策更新</h2>
+        <p>如本隐私政策日后有更新，我们将在本页面发布最新内容并更新生效日期。</p>
+
+        <h2>6. 联系我们</h2>
+        <p>如您对本隐私政策或本应用有任何疑问，请通过 <a href="https://github.com/ruancanghui-hub/match-battle-private/issues">GitHub 支持页面</a> 联系我们。</p>
+      </div>
+    </main>
+
+    <footer>&copy; 2026 Match Battle. All rights reserved.</footer>
+  </div>
+
+  <script>
+    let zh = false;
+    function toggleLang() {
+      zh = !zh;
+      document.getElementById('content-en').classList.toggle('hidden', zh);
+      document.getElementById('content-zh').classList.toggle('hidden', !zh);
+      document.getElementById('lang-toggle').textContent = zh ? 'English' : '中文';
+      document.getElementById('nav-support').textContent = zh ? '技术支持' : 'Support';
+    }
+  </script>
+</body>
+</html>

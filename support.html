@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Match Battle — Support</title>
+  <style>
+    :root {
+      --bg: #fff8e7;
+      --card: #ffffff;
+      --ink: #4a2511;
+      --muted: #7a5238;
+      --accent: #328338;
+      --border: #eedcb8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .brand { font-size: 24px; font-weight: 800; color: var(--ink); }
+    .nav { display: flex; gap: 10px; align-items: center; }
+    .nav a, .lang-btn {
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+      box-shadow: 0 4px 18px rgba(86, 44, 25, 0.06);
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    .sub { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+    h2 { margin-top: 24px; margin-bottom: 8px; font-size: 18px; }
+    p, li { color: #3a2010; font-size: 15px; }
+    ul { padding-left: 20px; }
+    footer { margin-top: 28px; text-align: center; font-size: 13px; color: var(--muted); }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">Match Battle</div>
+      <div class="nav">
+        <a href="index.html" id="nav-privacy">Privacy Policy</a>
+        <button class="lang-btn" id="lang-toggle" onclick="toggleLang()">中文</button>
+      </div>
+    </header>
+
+    <main class="card">
+      <div id="content-en">
+        <h1>Support</h1>
+        <div class="sub">Match Battle — 90-Second Orchard Match-3 Duel</div>
+
+        <h2>Frequently Asked Questions</h2>
+        <ul>
+          <li><strong>How do I play?</strong> Tap two adjacent tiles or swipe to swap and match 3 or more. In Solo Duel and Online Duel, both players start on the same board and race for the highest score in 90 seconds.</li>
+          <li><strong>How do I play with a friend?</strong> Open <em>Online Duel</em>, create a room to get a 6-digit Room Code, and share it with your friend to join.</li>
+          <li><strong>Why is there no sound?</strong> Check the Music &amp; Sound toggles in Settings on the home screen, and make sure your iPhone silent switch is off.</li>
+          <li><strong>How do I switch language?</strong> Tap the Settings icon on the home screen and tap <em>Language</em> to switch between English and Chinese.</li>
+        </ul>
+
+        <h2>Contact &amp; Bug Reports</h2>
+        <p>Need help or want to report an issue? Please open an issue on our <a href="https://github.com/ruancanghui-hub/match-battle-private/issues">GitHub Support Page</a> and include your device model and iOS version.</p>
+      </div>
+
+      <div id="content-zh" class="hidden">
+        <h1>技术支持</h1>
+        <div class="sub">霓晶对决 · Match Battle — 90 秒果园双人三消对战</div>
+
+        <h2>常见问题</h2>
+        <ul>
+          <li><strong>如何游玩？</strong>轻点相邻两格或滑动一格交换，三连即可消除。人机竞速与真人对战均为 90 秒，双方从同一棋盘出发，时间结束时总分高者获胜。</li>
+          <li><strong>如何和好友联机？</strong>进入「真人对战」，创建房间获取六位数字房号，发送给好友输入房号即可加入。</li>
+          <li><strong>没有声音怎么办？</strong>请在首页点击右上角「设置」检查音乐与音效开关，并确认 iPhone 侧边静音键未开启。</li>
+          <li><strong>如何切换中英文？</strong>在首页点击「设置」→「语言」即可一键切换。</li>
+        </ul>
+
+        <h2>问题反馈与联系</h2>
+        <p>如需帮助或反馈问题，请前往 <a href="https://github.com/ruancanghui-hub/match-battle-private/issues">GitHub 支持页面</a> 提交 Issue，并附上您的设备型号与 iOS 版本。</p>
+      </div>
+    </main>
+
+    <footer>&copy; 2026 Match Battle. All rights reserved.</footer>
+  </div>
+
+  <script>
+    let zh = false;
+    function toggleLang() {
+      zh = !zh;
+      document.getElementById('content-en').classList.toggle('hidden', zh);
+      document.getElementById('content-zh').classList.toggle('hidden', !zh);
+      document.getElementById('lang-toggle').textContent = zh ? 'English' : '中文';
+      document.getElementById('nav-privacy').textContent = zh ? '隐私政策' : 'Privacy Policy';
+    }
+  </script>
+</body>
+</html>
